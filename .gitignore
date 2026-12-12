@@ -1,3 +1,6 @@
 data/raw/
 logs/*.log
 *.tmp
+*.log
+*.tar.gz
+backup/
